@@ -8,6 +8,6 @@
   font-size: 25px;
   cursor: pointer;
   &:hover {
-   background: color.adjust($point-color, $lightness: -20%);
+    background-color: #2359ce;
   }
 }

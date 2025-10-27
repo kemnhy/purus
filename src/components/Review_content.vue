@@ -848,7 +848,7 @@ const closeCouponModal = () => {
   justify-content: center;
   gap: 8px;
   padding: 16px 24px;
-  background: linear-gradient(135deg, $point-color, lighten($point-color, 10%));
+  background: linear-gradient(135deg, $point-color, #4e80ee);
   color: white;
   border: none;
   border-radius: 12px;
@@ -944,7 +944,7 @@ const closeCouponModal = () => {
   width: 80px;
   height: 80px;
   border-radius: 50%;
-  background: linear-gradient(135deg, $point-color, lighten($point-color, 20%));
+  background: linear-gradient(135deg, $point-color, #92b3fa);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1009,7 +1009,7 @@ const closeCouponModal = () => {
   gap: 8px;
 
   &:hover {
-    background-color: darken($point-color, 10%);
+    background-color: #2155c5;
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba($point-color, 0.3);
   }
@@ -1018,7 +1018,7 @@ const closeCouponModal = () => {
     background-color: #10b981;
 
     &:hover {
-      background-color: darken(#10b981, 10%);
+      background-color: #0e9467;
     }
   }
 
@@ -1067,7 +1067,7 @@ const closeCouponModal = () => {
   transition: background-color 0.3s ease;
 
   &:hover {
-    background-color: darken($point-color, 10%);
+    background-color: #2155c5;
   }
 }
 
@@ -1537,7 +1537,7 @@ const closeCouponModal = () => {
     border-radius: 10px;
 
     &:hover {
-      background: darken($point-color, 10%);
+      background: #2155c5;
     }
   }
 }
