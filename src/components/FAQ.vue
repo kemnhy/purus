@@ -73,7 +73,7 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-@import "@/assets/styles/_variables.scss";
+@use "/src/assets/styles/variables" as *;
 
 .faq {
   font-family: "Pretendard", sans-serif;

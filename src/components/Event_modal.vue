@@ -152,7 +152,7 @@ $border-grad: linear-gradient(135deg, $g1 0%, $g2 25%, $g3 60%, $g4 100%);
         border: transparent;
       }
       &:hover {
-        background-color: darken($grey-color, 8%);
+        background-color: #c2c2c2;
       }
     }
   }

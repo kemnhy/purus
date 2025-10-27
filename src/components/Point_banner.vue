@@ -73,7 +73,7 @@ const goEstimate = ()=>{
     padding-bottom: 2.5px;
   }
   &:hover {
-    background-color: darken($point-color, 5%);
+    background-color: #2358ca;
   }
 }
 // 768px 반응형 테블릿
